@@ -1,0 +1,1337 @@
+{
+    "ayam_bacem": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Bacem"
+    },
+    "ayam_bacem_paha": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Bacem Paha"
+    },
+    "ayam_bakar": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Bakar"
+    },
+    "ayam_bakar_dada": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Bakar Dada"
+    },
+    "ayam_bakar_paha": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Bakar Paha"
+    },
+    "ayam_bakar_sayap": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Bakar Sayap"
+    },
+    "ayam_bakar_utuh": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Bakar Utuh"
+    },
+    "ayam_cabe_hijau": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Cabe Hijau"
+    },
+    "ayam_goreng": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng"
+    },
+    "ayam_goreng_balado": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Balado"
+    },
+    "ayam_goreng_dada": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Dada"
+    },
+    "ayam_goreng_katsu": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Katsu"
+    },
+    "ayam_goreng_kepala": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Kepala"
+    },
+    "ayam_goreng_kremes": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Kremes"
+    },
+    "ayam_goreng_paha": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Paha"
+    },
+    "ayam_goreng_sayap": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Sayap"
+    },
+    "ayam_goreng_tepung": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Tepung"
+    },
+    "ayam_goreng_teriyaki": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Teriyaki"
+    },
+    "ayam_goreng_ungkep": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Ungkep"
+    },
+    "ayam_goreng_utuh": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Goreng Utuh"
+    },
+    "ayam_gulai": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Gulai"
+    },
+    "ayam_gulai_dada": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Gulai Dada"
+    },
+    "ayam_gulai_paha": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Gulai Paha"
+    },
+    "ayam_kecap": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Kecap"
+    },
+    "ayam_kepala": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Kepala"
+    },
+    "ayam_kremes": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Kremes"
+    },
+    "ayam_opor_dada": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Opor Dada"
+    },
+    "ayam_opor_paha": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Opor Paha"
+    },
+    "ayam_opor_sayap": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Opor Sayap"
+    },
+    "ayam_paha_soto": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Paha Soto"
+    },
+    "ayam_panggang": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Panggang"
+    },
+    "ayam_panggang_dada": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Panggang Dada"
+    },
+    "ayam_panggang_paha": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Panggang Paha"
+    },
+    "ayam_penyet": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Penyet"
+    },
+    "ayam_pop": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Pop"
+    },
+    "ayam_pop_dada": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Pop Dada"
+    },
+    "ayam_pop_paha": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Pop Paha"
+    },
+    "ayam_potong": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Potong"
+    },
+    "ayam_rendang": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Ayam Rendang"
+    },
+    "ayam_rollade": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Rollade"
+    },
+    "ayam_sayap_bacem": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Sayap Bacem"
+    },
+    "ayam_suwir": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ayam Suwir"
+    },
+    "babat": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Babat"
+    },
+    "bakso": {
+        "calories": 50,
+        "unit": "portion",
+        "display_name": "Bakso"
+    },
+    "bakso_besar": {
+        "calories": 50,
+        "unit": "portion",
+        "display_name": "Bakso Besar"
+    },
+    "bakso_daging": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Bakso Daging"
+    },
+    "bakso_daging_isi_keju": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Bakso Daging Isi Keju"
+    },
+    "bakso_daging_isi_telur": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Bakso Daging Isi Telur"
+    },
+    "bakso_goreng": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Bakso Goreng"
+    },
+    "bakso_ikan": {
+        "calories": 50,
+        "unit": "portion",
+        "display_name": "Bakso Ikan"
+    },
+    "bakso_kecil": {
+        "calories": 50,
+        "unit": "portion",
+        "display_name": "Bakso Kecil"
+    },
+    "bakso_sapi_saus_padang": {
+        "calories": 50,
+        "unit": "portion",
+        "display_name": "Bakso Sapi Saus Padang"
+    },
+    "bakso_udang": {
+        "calories": 50,
+        "unit": "portion",
+        "display_name": "Bakso Udang"
+    },
+    "bakwan": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Bakwan"
+    },
+    "bakwan_jagung": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Bakwan Jagung"
+    },
+    "bawang_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Bawang Goreng"
+    },
+    "bawang_merah_cincang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Bawang Merah Cincang"
+    },
+    "bayam": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Bayam"
+    },
+    "brokoli_potong": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Brokoli Potong"
+    },
+    "bumbu_gulai": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Bumbu Gulai"
+    },
+    "bumbu_kacang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Bumbu Kacang"
+    },
+    "bumbu_rendang": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Bumbu Rendang"
+    },
+    "buncis": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Buncis"
+    },
+    "cabai_hijau": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Cabai Hijau"
+    },
+    "cabai_merah": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Cabai Merah"
+    },
+    "cabai_rawit": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Cabai Rawit"
+    },
+    "capcay": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Capcay"
+    },
+    "ceker_ayam": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Ceker Ayam"
+    },
+    "chili_oil": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Chili Oil"
+    },
+    "cireng": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Cireng"
+    },
+    "coklat_meses": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Coklat Meses"
+    },
+    "daging_cincang": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Daging Cincang"
+    },
+    "daging_sapi": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Daging Sapi"
+    },
+    "daging_sapi_potong": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Daging Sapi Potong"
+    },
+    "daun_bawang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Daun Bawang"
+    },
+    "daun_jeruk": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Daun Jeruk"
+    },
+    "daun_kemangi": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Daun Kemangi"
+    },
+    "daun_pepaya": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Daun Pepaya"
+    },
+    "daun_singkong": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Daun Singkong"
+    },
+    "dendeng": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Dendeng"
+    },
+    "dendeng_balado": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Dendeng Balado"
+    },
+    "emping": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Emping"
+    },
+    "gado_gado": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gado Gado"
+    },
+    "gorengan": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Gorengan"
+    },
+    "gorengan_bakso": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gorengan Bakso"
+    },
+    "gudeg": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gudeg"
+    },
+    "gulai": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai"
+    },
+    "gulai_cumi": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai Cumi"
+    },
+    "gulai_daging": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Gulai Daging"
+    },
+    "gulai_ikan": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai Ikan"
+    },
+    "gulai_kepala_ikan": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai Kepala Ikan"
+    },
+    "gulai_kikil": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai Kikil"
+    },
+    "gulai_kol": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai Kol"
+    },
+    "gulai_nangka": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai Nangka"
+    },
+    "gulai_otak": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai Otak"
+    },
+    "gulai_tunjang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Gulai Tunjang"
+    },
+    "hati": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Hati"
+    },
+    "iga_sapi": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Iga Sapi"
+    },
+    "ikan_bakar": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Ikan Bakar"
+    },
+    "ikan_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Ikan Goreng"
+    },
+    "ikan_teri": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Ikan Teri"
+    },
+    "jagung": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Jagung"
+    },
+    "jagung_muda": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Jagung Muda"
+    },
+    "jamur": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Jamur"
+    },
+    "jeruk_nipis": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Jeruk Nipis"
+    },
+    "kacang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kacang"
+    },
+    "kacang_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Kacang Goreng"
+    },
+    "kacang_kedelai": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kacang Kedelai"
+    },
+    "kacang_panjang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kacang Panjang"
+    },
+    "kacang_polong": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kacang Polong"
+    },
+    "kangkung": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kangkung"
+    },
+    "kecambah": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kecambah"
+    },
+    "kecap": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kecap"
+    },
+    "keju": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Keju"
+    },
+    "kembang_kol": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kembang Kol"
+    },
+    "kentang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kentang"
+    },
+    "kentang_balado": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kentang Balado"
+    },
+    "kentang_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Kentang Goreng"
+    },
+    "kentang_kering": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kentang Kering"
+    },
+    "kering_tempe": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kering Tempe"
+    },
+    "kerupuk": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kerupuk"
+    },
+    "kerupuk_udang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kerupuk Udang"
+    },
+    "ketupat": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Ketupat"
+    },
+    "kol": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kol"
+    },
+    "kol_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Kol Goreng"
+    },
+    "kol_merah": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kol Merah"
+    },
+    "kol_rebus": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kol Rebus"
+    },
+    "kopi_hitam": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kopi Hitam"
+    },
+    "koya": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Koya"
+    },
+    "krecek": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Krecek"
+    },
+    "kremesan": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kremesan"
+    },
+    "krupuk_udang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Krupuk Udang"
+    },
+    "kuah_cuko": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kuah Cuko"
+    },
+    "kuah_gudeg": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kuah Gudeg"
+    },
+    "kuah_gulai": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kuah Gulai"
+    },
+    "kuah_mie_ayam": {
+        "calories": 350,
+        "unit": "portion",
+        "display_name": "Kuah Mie Ayam"
+    },
+    "kuah_opor": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kuah Opor"
+    },
+    "kuah_soto": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kuah Soto"
+    },
+    "kulit": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Kulit"
+    },
+    "kwetiau_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Kwetiau Goreng"
+    },
+    "labu_siam_rebus": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Labu Siam Rebus"
+    },
+    "lalapan": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Lalapan"
+    },
+    "lemak_sapi": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Lemak Sapi"
+    },
+    "lontong": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Lontong"
+    },
+    "lumpia": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Lumpia"
+    },
+    "martabak_manis": {
+        "calories": 400,
+        "unit": "portion",
+        "display_name": "Martabak Manis"
+    },
+    "martabak_telur": {
+        "calories": 400,
+        "unit": "portion",
+        "display_name": "Martabak Telur"
+    },
+    "mie_ayam": {
+        "calories": 350,
+        "unit": "portion",
+        "display_name": "Mie Ayam"
+    },
+    "mie_bihun": {
+        "calories": 350,
+        "unit": "portion",
+        "display_name": "Mie Bihun"
+    },
+    "mie_goreng": {
+        "calories": 350,
+        "unit": "portion",
+        "display_name": "Mie Goreng"
+    },
+    "mie_instan": {
+        "calories": 350,
+        "unit": "portion",
+        "display_name": "Mie Instan"
+    },
+    "mie_instan_double": {
+        "calories": 350,
+        "unit": "portion",
+        "display_name": "Mie Instan Double"
+    },
+    "mie_kuning": {
+        "calories": 350,
+        "unit": "portion",
+        "display_name": "Mie Kuning"
+    },
+    "nasi": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi"
+    },
+    "nasi_ayam_bakar": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Ayam Bakar"
+    },
+    "nasi_ayam_geprek": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Ayam Geprek"
+    },
+    "nasi_ayam_goreng": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Nasi Ayam Goreng"
+    },
+    "nasi_ayam_kremesan": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Ayam Kremesan"
+    },
+    "nasi_ayam_teriyaki": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Ayam Teriyaki"
+    },
+    "nasi_goreng": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Nasi Goreng"
+    },
+    "nasi_gudeg": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Gudeg"
+    },
+    "nasi_kuning": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Kuning"
+    },
+    "nasi_padang": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Padang"
+    },
+    "nasi_pecel": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Pecel"
+    },
+    "nasi_uduk": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Nasi Uduk"
+    },
+    "opor_ayam": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Opor Ayam"
+    },
+    "opor_telur": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Opor Telur"
+    },
+    "pakchoy": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Pakchoy"
+    },
+    "pangsit_ayam": {
+        "calories": 200,
+        "unit": "portion",
+        "display_name": "Pangsit Ayam"
+    },
+    "pangsit_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pangsit Goreng"
+    },
+    "pangsit_rebus": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Pangsit Rebus"
+    },
+    "paprika": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Paprika"
+    },
+    "pare": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Pare"
+    },
+    "paru": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Paru"
+    },
+    "paru_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Paru Goreng"
+    },
+    "pempek": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pempek"
+    },
+    "pempek_adaan": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pempek Adaan"
+    },
+    "pempek_kapal_selam": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pempek Kapal Selam"
+    },
+    "pempek_kriting": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pempek Kriting"
+    },
+    "pempek_kulit": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pempek Kulit"
+    },
+    "pempek_lenjer": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pempek Lenjer"
+    },
+    "pempek_pastel": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pempek Pastel"
+    },
+    "pempek_tahu": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Pempek Tahu"
+    },
+    "perkedel": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Perkedel"
+    },
+    "petai": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Petai"
+    },
+    "potong": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Potong"
+    },
+    "rambak": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Rambak"
+    },
+    "rawon": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Rawon"
+    },
+    "rempeyek": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Rempeyek"
+    },
+    "rendang": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Rendang"
+    },
+    "risol": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Risol"
+    },
+    "sambal": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Sambal"
+    },
+    "sambal_ati": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Sambal Ati"
+    },
+    "sambal_balado": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Sambal Balado"
+    },
+    "sambal_dabu_dabu": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Sambal Dabu Dabu"
+    },
+    "sambal_goreng_tempe": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Sambal Goreng Tempe"
+    },
+    "sambal_hijau": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Sambal Hijau"
+    },
+    "sambal_kecap": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Sambal Kecap"
+    },
+    "sambal_matah": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Sambal Matah"
+    },
+    "saos_tomat": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Saos Tomat"
+    },
+    "sate": {
+        "calories": 40,
+        "unit": "portion",
+        "display_name": "Sate"
+    },
+    "sate_ayam": {
+        "calories": 40,
+        "unit": "portion",
+        "display_name": "Sate Ayam"
+    },
+    "sate_jeroan": {
+        "calories": 40,
+        "unit": "portion",
+        "display_name": "Sate Jeroan"
+    },
+    "sate_padang": {
+        "calories": 40,
+        "unit": "portion",
+        "display_name": "Sate Padang"
+    },
+    "saus_sambal": {
+        "calories": 30,
+        "unit": "portion",
+        "display_name": "Saus Sambal"
+    },
+    "sawi_rebus": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Sawi Rebus"
+    },
+    "sayur_asem": {
+        "calories": 50,
+        "unit": "portion",
+        "display_name": "Sayur Asem"
+    },
+    "sayur_nangka": {
+        "calories": 50,
+        "unit": "portion",
+        "display_name": "Sayur Nangka"
+    },
+    "selada": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Selada"
+    },
+    "seledri": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Seledri"
+    },
+    "serundeng": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Serundeng"
+    },
+    "siomay": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Siomay"
+    },
+    "siomay_bulat": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Siomay Bulat"
+    },
+    "siomay_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Siomay Goreng"
+    },
+    "siomay_isian": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Siomay Isian"
+    },
+    "siomay_pare": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Siomay Pare"
+    },
+    "sop_daging": {
+        "calories": 250,
+        "unit": "portion",
+        "display_name": "Sop Daging"
+    },
+    "sosis": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Sosis"
+    },
+    "soto": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Soto"
+    },
+    "soto_betawi": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Soto Betawi"
+    },
+    "soto_mie": {
+        "calories": 350,
+        "unit": "portion",
+        "display_name": "Soto Mie"
+    },
+    "tahu": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Tahu"
+    },
+    "tahu_bacem": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Tahu Bacem"
+    },
+    "tahu_bakso": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Tahu Bakso"
+    },
+    "tahu_bali": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Tahu Bali"
+    },
+    "tahu_dadu": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Tahu Dadu"
+    },
+    "tahu_goreng": {
+        "calories": 130,
+        "unit": "portion",
+        "display_name": "Tahu Goreng"
+    },
+    "tahu_putih": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Tahu Putih"
+    },
+    "tambusu": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tambusu"
+    },
+    "telur": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur"
+    },
+    "telur_asin": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Asin"
+    },
+    "telur_asin_setengah": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Asin Setengah"
+    },
+    "telur_bacem": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Bacem"
+    },
+    "telur_bacem_seperempat": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Bacem Seperempat"
+    },
+    "telur_bacem_setengah": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Bacem Setengah"
+    },
+    "telur_ceplok": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Ceplok"
+    },
+    "telur_dadar": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Dadar"
+    },
+    "telur_dadar_setengah": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Dadar Setengah"
+    },
+    "telur_goreng": {
+        "calories": 130,
+        "unit": "portion",
+        "display_name": "Telur Goreng"
+    },
+    "telur_puyuh": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Puyuh"
+    },
+    "telur_rebus": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Rebus"
+    },
+    "telur_rebus_balado": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Rebus Balado"
+    },
+    "telur_rebus_balado_setengah": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Rebus Balado Setengah"
+    },
+    "telur_rebus_cacah": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Rebus Cacah"
+    },
+    "telur_rebus_gulai": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Rebus Gulai"
+    },
+    "telur_rebus_opor": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Rebus Opor"
+    },
+    "telur_rebus_seperempat": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Rebus Seperempat"
+    },
+    "telur_rebus_setengah": {
+        "calories": 80,
+        "unit": "portion",
+        "display_name": "Telur Rebus Setengah"
+    },
+    "tempe": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tempe"
+    },
+    "tempe_bacem": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tempe Bacem"
+    },
+    "tempe_balado": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tempe Balado"
+    },
+    "tempe_dadu": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tempe Dadu"
+    },
+    "tempe_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Tempe Goreng"
+    },
+    "tempe_orek": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tempe Orek"
+    },
+    "teri_balado": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Teri Balado"
+    },
+    "terong_balado": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Terong Balado"
+    },
+    "terong_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Terong Goreng"
+    },
+    "tetelan": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tetelan"
+    },
+    "timun": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Timun"
+    },
+    "tomat": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tomat"
+    },
+    "tomat_potong": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Tomat Potong"
+    },
+    "ubi_goreng": {
+        "calories": 150,
+        "unit": "portion",
+        "display_name": "Ubi Goreng"
+    },
+    "udang": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Udang"
+    },
+    "urap_urap": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Urap Urap"
+    },
+    "wortel": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Wortel"
+    },
+    "wortel_potong": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Wortel Potong"
+    },
+    "acar": {
+        "calories": 100,
+        "unit": "portion",
+        "display_name": "Acar"
+    }
+}
