@@ -1,0 +1,10 @@
+training/*.py
+training/*.ipynb
+training/.git/
+data/
+*.ipynb
+*.pyc
+__pycache__/
+.git/
+.claude/
+.openclaude/
